@@ -94,28 +94,29 @@ Core : [CHANGELOG.md](Core/CHANGELOG.md)
 
 ### Node.js
 
-* 25.8.2
-* 24.14.1
+* 26.15.0
+* 24.24.0
+* 22.24.0
 
 
 ## 動作確認環境
 
 | プラットフォーム | ブラウザ | バージョン |
 | --- | --- | --- |
-| Android | Google Chrome | 145.0.7680.164 |
-| Android | Microsoft Edge | 146.0.3856.71 |
-| Android | Mozilla Firefox | 148.0.2 |
-| iOS / iPadOS | Google Chrome | 147.0.7727.22 |
-| iOS / iPadOS | Microsoft Edge | 146.0.3856.77 |
-| iOS / iPadOS | Mozilla Firefox | 149.0 |
-| iOS / iPadOS | Safari | 26.4 |
-| macOS | Google Chrome | 146.0.7680.165 |
-| macOS | Microsoft Edge | 146.0.3856.72 |
-| macOS | Mozilla Firefox | 149.0 |
-| macOS | Safari | 26.4 |
-| Windows | Google Chrome | 146.0.7680.165 |
-| Windows | Microsoft Edge | 146.0.3856.78 |
-| Windows | Mozilla Firefox | 149.0 |
+| Android | Google Chrome | 159.0.8154.58 |
+| Android | Microsoft Edge | 158.0.4370.61 |
+| Android | Mozilla Firefox | 162.0 |
+| iOS / iPadOS | Google Chrome | 159.0.8154.57 |
+| iOS / iPadOS | Microsoft Edge | 159.0.4402.56 |
+| iOS / iPadOS | Mozilla Firefox | 162.1 |
+| iOS / iPadOS | Safari | 27.3 |
+| macOS | Google Chrome | 159.0.8154.108 |
+| macOS | Microsoft Edge | 159.0.4402.55 |
+| macOS | Mozilla Firefox | 162.0.1 |
+| macOS | Safari | 27.3 |
+| Windows | Google Chrome | 159.0.8154.59 |
+| Windows | Microsoft Edge | 159.0.4402.55 |
+| Windows | Mozilla Firefox | 162.0 |
 
 Note: 動作確認時のサーバの起動は `./Samples/TypeScript/Demo/package.json` の `serve` スクリプトを使用して行っています。
 

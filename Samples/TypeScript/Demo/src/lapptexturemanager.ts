@@ -100,6 +100,13 @@ export class LAppTextureManager {
               this._glManager.getGl().UNPACK_PREMULTIPLY_ALPHA_WEBGL,
               1
             );
+        } else {
+          this._glManager
+            .getGl()
+            .pixelStorei(
+              this._glManager.getGl().UNPACK_PREMULTIPLY_ALPHA_WEBGL,
+              0
+            );
         }
 
         // テクスチャにピクセルを書き込む

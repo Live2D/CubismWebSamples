@@ -207,7 +207,7 @@ export class LAppDelegate {
    * Canvasを生成配置、Subdelegateを初期化する
    */
   private initializeSubdelegates(): void {
-    let width: number = 100;
+    let width: number;
     let height: number = 100;
     if (LAppDefine.CanvasNum > 3) {
       const widthunit: number = Math.ceil(Math.sqrt(LAppDefine.CanvasNum));
@@ -223,8 +223,8 @@ export class LAppDelegate {
     for (let i = 0; i < LAppDefine.CanvasNum; i++) {
       const canvas = document.createElement('canvas');
       this._canvases[i] = canvas;
-      canvas.style.width = `${width}vw`;
-      canvas.style.height = `${height}vh`;
+      canvas.style.width = `${width}svw`;
+      canvas.style.height = `${height}svh`;
 
       // キャンバスを DOM に追加
       document.body.appendChild(canvas);
