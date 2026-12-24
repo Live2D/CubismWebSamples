@@ -127,7 +127,7 @@ export class LAppView {
     const textureManager = this._subdelegate.getTextureManager();
     const resourcesPath = LAppDefine.ResourcesPath;
 
-    let imageName = '';
+    let imageName: string;
 
     // 背景画像初期化
     imageName = LAppDefine.BackImageName;

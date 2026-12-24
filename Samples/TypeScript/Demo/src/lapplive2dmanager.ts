@@ -89,17 +89,23 @@ export class LAppLive2DManager {
     CubismWebGLOffscreenManager.getInstance().beginFrameProcess(gl);
 
     const { width, height } = this._subdelegate.getCanvas();
+    const aspectRatio = width / height;
+    const displayRatio = height / width;
 
     const projection: CubismMatrix44 = new CubismMatrix44();
     const model: LAppModel = this._models[0];
 
     if (model.getModel()) {
-      if (model.getModel().getCanvasWidth() > 1.0 && width < height) {
-        // 横に長いモデルを縦長ウィンドウに表示する際モデルの横サイズでscaleを算出する
+      const canvasRatio =
+        model.getModel().getCanvasHeight() / model.getModel().getCanvasWidth();
+      if (canvasRatio < displayRatio) {
+        // 横長モデルを幅に合わせて縦方向のスケールを調整
         model.getModelMatrix().setWidth(2.0);
-        projection.scale(1.0, width / height);
+        projection.scale(1.0, aspectRatio);
       } else {
-        projection.scale(height / width, 1.0);
+        // 縦長モデルを高さに合わせて横方向のスケールを調整
+        model.getModelMatrix().setHeight(2.0);
+        projection.scale(displayRatio, 1.0);
       }
 
       // 必要があればここで乗算

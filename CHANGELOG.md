@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 
+## [5-r.6] - 2026-12-24
+
+### Changed
+
+* Change to enable be able to handle rendering when images are loaded via `straight alpha`.
+
+### Fixed
+
+* Fix an issue where parts of the model were cut off on some devices and browsers.
+
+
 ## [5-r.5] - 2026-04-02
 
 ### Changed
@@ -357,6 +368,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 * Fix issue with reloading model images in WebKit.
 
 
+[5-r.6]: https://github.com/Live2D/CubismWebSamples/compare/5-r.5...5-r.6
 [5-r.5]: https://github.com/Live2D/CubismWebSamples/compare/5-r.5-beta.3.1...5-r.5
 [5-r.5-beta.3.1]: https://github.com/Live2D/CubismWebSamples/compare/5-r.5-beta.3...5-r.5-beta.3.1
 [5-r.5-beta.3]: https://github.com/Live2D/CubismWebSamples/compare/5-r.5-beta.2...5-r.5-beta.3
